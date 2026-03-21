@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vipin Sharma, Front-End Developer and BCA Student at MUJ.">
+    <meta name="theme-color" content="#050505">
+    <meta property="og:title" content="Vipin Sharma | Premium Portfolio">
+    <meta property="og:description" content="Front-End Developer specializing in React, JavaScript, and responsive UI.">
+    <meta property="og:image" content="preview.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <title>Vipin Sharma Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vipin Sharma",
+      "jobTitle": "Front-End Developer",
+      "description": "Front-End Developer and BCA Student specializing in React, JavaScript, and responsive UI.",
+      "url": "https://sharmavipin1220.github.io/my-portfolio",
+      "sameAs": [
+        "https://github.com/sharmavipin1220"
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <audio id="click-sound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3" preload="auto"></audio>
+
+    <div id="preloader">
+        <div class="loader-content"
+            style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <h1 class="loader-text" data-text="Vipin.">Vipin.</h1>
+            <div id="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="custom-cursor-trail" id="cursor-trail"></div>
+
+    <div class="mesh-bg">
+        <div id="tsparticles" class="particles-bg"></div>
+
+        <div class="mesh-blob blob-1"></div>
+        <div class="mesh-blob blob-2"></div>
+        <div class="mesh-blob blob-3"></div>
+    </div>
+
+    <header id="header">
+        <nav class="navbar">
+            <div class="logo">Vipin<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#about" class="active">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-btn magnetic" aria-label="Toggle Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="hero">
+            <h1 class="hero-bg-text parallax-el" data-speed="-0.03">Vipin</h1>
+
+            <div class="hero-content parallax-el" data-speed="0.02">
+                <div class="badge magnetic">BCA Student @ Manipal University Jaipur</div>
+                <p class="subtitle">Welcome to my digital space</p>
+                <h1>Hi, I'm <span class="highlight">Vipin Sharma</span></h1>
+                <p class="description">I am a <span id="typing-text" class="highlight-text"></span><span
+                        class="cursor-blink">|</span></p>
+
+                <p
+                    style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin-bottom: 2rem; line-height: 1.6;">
+                    I specialize in crafting engaging, responsive, and user-centric web applications. Blending my
+                    academic knowledge with hands-on coding experience, I turn complex problems into elegant digital
+                    solutions.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://github.com/sharmavipin1220" target="_blank" aria-label="GitHub"
+                        class="social-icon magnetic"><i class="fa-brands fa-github"></i></a>
+                    <a href="mailto:ivipin1220@gmail.com" aria-label="Email" class="social-icon magnetic"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:7266825804" aria-label="Phone" class="social-icon magnetic"><i
+                            class="fa-solid fa-phone"></i></a>
+                </div>
+
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-glow magnetic">View My Work</a>
+                    <a href="resume.pdf" download class="btn btn-outline magnetic" id="download-cv"><i
+                            class="fa-solid fa-download"></i> Download CV</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Expertise</span></h2>
+
+                <div class="skills-grid" id="skills-container">
+                    <div class="skill-item magnetic"><i class="fa-brands fa-html5"></i> HTML5 <span
+                            class="skill-level">Advanced</span></div>
+                    <div class="skill-item magnetic"><i class="fa-brands fa-css3-alt"></i> CSS3 <span
+                            class="skill-level">Advanced</span></div>
+                    <div class="skill-item magnetic"><i class="fa-brands fa-js"></i> JavaScript <span
+                            class="skill-level">Intermediate</span></div>
+                    <div class="skill-item magnetic"><i class="fa-brands fa-react"></i> React.js <span
+                            class="skill-level">Basic</span></div>
+                    <div class="skill-item magnetic"><i class="fa-brands fa-bootstrap"></i> Bootstrap <span
+                            class="skill-level">Basic</span></div>
+                    <div class="skill-item magnetic"><i class="fa-brands fa-git-alt"></i> Git & GitHub <span
+                            class="skill-level">Intermediate</span></div>
+                    <div class="skill-item magnetic"><i class="fa-solid fa-code"></i> VS Code <span
+                            class="skill-level">Intermediate</span></div>
+                    <div class="skill-item magnetic"><i class="fa-solid fa-mobile-screen"></i> Responsive UI <span
+                            class="skill-level">Intermediate</span></div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3.5rem;">
+                    <p
+                        style="color: var(--text-muted); font-size: 1.1rem; background: var(--card-bg); display: inline-block; padding: 10px 25px; border-radius: 30px; border: 1px solid var(--glass-border);">
+                        🌱 <strong>Currently Learning:</strong>
+                        <span class="tech-hover">React.js <i class="fa-brands fa-react float-icon"></i></span> &
+                        <span class="tech-hover">Bootstrap <i class="fa-solid fa-bootstrap float-icon"></i></span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section">
+            <div class="container">
+                <h2 class="section-title">Education & <span class="highlight">Certifications</span></h2>
+                <div class="timeline">
+
+                    <div class="timeline-item magnetic">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <div class="timeline-subtitle"><i class="fa-solid fa-graduation-cap"></i> Manipal University
+                                Jaipur | 2021 - 2025</div>
+                            <div class="timeline-text">Focusing on modern software development, web technologies, and
+                                database management.</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item magnetic">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Professional Certifications</h3>
+                            <div class="timeline-subtitle"><i class="fa-solid fa-certificate"></i> Completed in 2025
+                            </div>
+                            <div class="timeline-text">
+                                <a href="https://www.coursera.org/account/accomplishments/verify/AVF58ZJ8DC84"
+                                    target="_blank" class="cert-link"><i class="fa-solid fa-award"></i> IBM Data
+                                    Analytics</a>
+                                <a href="https://www.coursera.org/account/accomplishments/specialization/BDKLOADZFFHE"
+                                    target="_blank" class="cert-link"><i class="fa-solid fa-award"></i> Google
+                                    Workspace Admin</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item magnetic">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>High School & Intermediate</h3>
+                            <div class="timeline-subtitle"><i class="fa-solid fa-school"></i> UP Board of Secondary
+                                Education | 2018 - 2020</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="education-section">
+            <div class="container">
+                <h2 class="section-title">My <span class="highlight">Experience</span></h2>
+                <div class="timeline">
+
+                    <div class="timeline-item magnetic">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Front-End Development (Self Practice)</h3>
+                            <div class="timeline-subtitle"><i class="fa-solid fa-laptop-code"></i> Independent Projects
+                                | 2023 - Present</div>
+                            <div class="timeline-text">
+                                <ul>
+                                    <li>Developed multiple modern web applications to master responsive layouts and
+                                        interactive UI elements.</li>
+                                    <li>Implemented dynamic features using JavaScript (ES6+), DOM manipulation, and
+                                        React.js basics.</li>
+                                    <li>Consistently tested, debugged, and optimized code for cross-browser
+                                        compatibility and better performance.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+
+                <div class="project-filters">
+                    <button class="filter-btn active magnetic" data-filter="all">All Projects</button>
+                    <button class="filter-btn magnetic" data-filter="js">JavaScript</button>
+                    <button class="filter-btn magnetic" data-filter="ui">UI/UX</button>
+                </div>
+
+                <div class="project-grid" id="cards-container">
+                    <div class="project-card" data-category="js" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                        <div class="card-inner">
+                            <img src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='grad1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%230f2027;stop-opacity:1' /%3E%3Cstop offset='50%25' style='stop-color:%23203a43;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%232c5364;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23grad1)' /%3E%3Ctext x='300' y='200' font-family='Space Grotesk, sans-serif' font-size='28' font-weight='bold' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle' letter-spacing='2'%3ERESPONSIVE PORTFOLIO%3C/text%3E%3C/svg%3E"
+                                alt="Portfolio UI" class="project-image" loading="lazy">
+                            <div class="project-info">
+                                <h3 class="project-title">Responsive Portfolio</h3>
+                                <p class="project-desc">A personal portfolio built using HTML, CSS, and JavaScript.
+                                    Features responsive design for all devices and modern UI.</p>
+                                <div class="project-tags">
+                                    <span>HTML</span><span>CSS</span><span>JS</span>
+                                </div>
+                                <div class="project-links" style="display: flex; gap: 15px; flex-wrap: wrap;">
+                                    <a href="https://github.com/sharmavipin1220/Personal-Portfolio" target="_blank"
+                                        class="project-link">Source <i class="fa-brands fa-github"></i></a>
+                                    <a href="#" target="_blank" class="project-link">Live Demo <i
+                                            class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="project-link details-btn">Details <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="ui js" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                        <div class="card-inner">
+                            <img src="data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Cdefs%3E%3ClinearGradient id='grad2' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' style='stop-color:%23141e30;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%23243b55;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='600' height='400' fill='url(%23grad2)' /%3E%3Ctext x='300' y='220' font-family='Space Grotesk, sans-serif' font-size='28' font-weight='bold' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle' letter-spacing='2'%3EINTERACTIVE LANDING PAGE%3C/text%3E%3C/svg%3E"
+                                alt="Landing Page UI" class="project-image" loading="lazy">
+                            <div class="project-info">
+                                <h3 class="project-title">Interactive Landing Page</h3>
+                                <p class="project-desc">Designed a highly interactive landing page with custom CSS
+                                    animations, responsive layout, and dynamic JavaScript elements.</p>
+                                <div class="project-tags">
+                                    <span>UI/UX</span><span>Animation</span><span>JS</span>
+                                </div>
+                                <div class="project-links" style="display: flex; gap: 15px; flex-wrap: wrap;">
+                                    <a href="https://github.com/sharmavipin1220/Interactive-Landing-Page"
+                                        target="_blank" class="project-link">Source <i
+                                            class="fa-brands fa-github"></i></a>
+                                    <a href="landing-page/index.html" target="_blank" class="project-link">Live Demo <i
+                                            class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                    <a href="#" class="project-link details-btn">Details <i
+                                            class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <h2 class="section-title">Let's build something <span class="highlight">great</span>.</h2>
+            <p class="contact-text">Currently seeking a Front-End Developer Internship. My inbox is always open!</p>
+
+            <div class="contact-cards">
+                <a href="mailto:ivipin1220@gmail.com" class="contact-card magnetic">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>ivipin1220@gmail.com</span>
+                </a>
+                <a href="tel:7266825804" class="contact-card magnetic">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+91 7266825804</span>
+                </a>
+            </div>
+
+            <div class="contact-form-container">
+                <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="contact-form"
+                    id="contactForm">
+                    <label for="name" class="sr-only">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required class="form-input">
+
+                    <label for="email" class="sr-only">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required class="form-input"
+                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+
+                    <label for="message" class="sr-only">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Your Message" required
+                        class="form-input form-textarea"></textarea>
+
+                    <button type="submit" class="btn btn-glow magnetic" id="submitBtn">Send Message <i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+
+            <div class="time-widget magnetic">
+                <i class="fa-regular fa-clock"></i> Local Time (IND): <span id="live-time">Loading...</span>
+            </div>
+
+            <p class="copyright">&copy; <span id="year">2026</span> Vipin Sharma. Crafted with passion.</p>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modal-img" src="" alt="Project Preview">
+            <h3 id="modal-title">Project Title</h3>
+            <p id="modal-desc">Detailed project description goes here...</p>
+            <div id="modal-tags" class="project-tags modal-tags-container"></div>
+            <div class="modal-action-links" id="modal-links">
+            </div>
+        </div>
+    </div>
+
+    <button id="scrollTopBtn" class="scroll-top-btn magnetic" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js" defer></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

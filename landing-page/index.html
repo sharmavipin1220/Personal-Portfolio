@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="click-sound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3" preload="auto"></audio>
+
+    <div id="preloader">
+        <div class="loader-content" style="display: flex; flex-direction: column; align-items: center;">
+            <h1 class="loader-text" data-text="Vipin.">Vipin.</h1>
+            <div id="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <div class="background-orbs">
+        <div id="tsparticles"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Vipin<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><button id="theme-toggle" class="theme-btn magnetic"><i class="fa-solid fa-moon"></i></button></li>
+            </ul>
+            <a href="#cta-section" class="btn btn-outline magnetic">Get Early Access</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge gs-reveal">v2.0 is now live ✨</div>
+                <h1 class="gs-reveal">Crafting <span class="text-gradient">Digital</span><br>Masterpieces.</h1>
+                <p class="gs-reveal">We build immersive, ultra-fast, and highly interactive web experiences that leave a lasting impression on your users.</p>
+                <div class="btn-group gs-reveal">
+                    <button class="btn btn-glow magnetic">Explore Features <i class="fa-solid fa-arrow-right"></i></button>
+                    <button class="btn btn-glass magnetic" id="open-demo"><i class="fa-solid fa-play"></i> Watch Demo</button>
+                </div>
+            </div>
+            
+            <div class="hero-visual gs-reveal-scale">
+                <div class="glass-mockup parallax-element">
+                    <div class="mockup-header">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="skeleton-line w-70"></div>
+                        <div class="skeleton-line w-100"></div>
+                        <div class="skeleton-line w-50"></div>
+                        <div class="skeleton-box">
+                            <i class="fa-brands fa-react spinner"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="logo-marquee">
+            <div class="marquee-track">
+                <span><i class="fa-brands fa-google"></i> Google</span>
+                <span><i class="fa-brands fa-meta"></i> Meta</span>
+                <span><i class="fa-brands fa-amazon"></i> Amazon</span>
+                <span><i class="fa-brands fa-microsoft"></i> Microsoft</span>
+                <span><i class="fa-brands fa-apple"></i> Apple</span>
+                <span><i class="fa-brands fa-spotify"></i> Spotify</span>
+                <span><i class="fa-brands fa-google"></i> Google</span>
+                <span><i class="fa-brands fa-meta"></i> Meta</span>
+                <span><i class="fa-brands fa-amazon"></i> Amazon</span>
+                <span><i class="fa-brands fa-microsoft"></i> Microsoft</span>
+                <span><i class="fa-brands fa-apple"></i> Apple</span>
+                <span><i class="fa-brands fa-spotify"></i> Spotify</span>
+            </div>
+        </div>
+
+        <section id="features" class="features">
+            <div class="section-header gs-reveal">
+                <h2>Why Choose <span class="text-gradient">Vipin?</span></h2>
+                <p>Engineered for performance. Designed for humans.</p>
+            </div>
+
+            <div class="bento-grid" id="features-grid">
+                <div class="bento-card bento-large magnetic-card feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                    <div class="card-icon">
+                        <lord-icon src="https://cdn.lordicon.com/kbtmbyzy.json" trigger="hover" colors="primary:#00f2fe,secondary:#4facfe" style="width:60px;height:60px"></lord-icon>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Zero layout shifts, sub-second load times, and buttery smooth 60fps animations across all devices.</p>
+                    <div class="card-glow"></div>
+                </div>
+                
+                <div class="bento-card magnetic-card feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                    <div class="card-icon">
+                        <lord-icon src="https://cdn.lordicon.com/whtfgdfm.json" trigger="hover" colors="primary:#00f2fe,secondary:#4facfe" style="width:60px;height:60px"></lord-icon>
+                    </div>
+                    <h3>Immersive UI</h3>
+                    <p>Stunning glassmorphism and modern aesthetics.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="bento-card magnetic-card feature-card" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                    <div class="card-icon">
+                        <lord-icon src="https://cdn.lordicon.com/rqqkvjqf.json" trigger="hover" colors="primary:#00f2fe,secondary:#4facfe" style="width:60px;height:60px"></lord-icon>
+                    </div>
+                    <h3>Bulletproof</h3>
+                    <p>Built with modern security standards in mind.</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section features">
+            <div class="section-header gs-reveal">
+                <h2>Wall of <span class="text-gradient">Love</span></h2>
+                <p>Don't just take our word for it.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card gs-reveal" data-tilt data-tilt-max="4">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review">"Vipin completely transformed how we build our interfaces. The speed and fluidity are just unmatched. Highly recommended!"</p>
+                    <div class="user-info">
+                        <div class="user-avatar" style="background: #ff5f56;">JD</div>
+                        <div>
+                            <h4>John Doe</h4>
+                            <span>CTO at TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card gs-reveal" data-tilt data-tilt-max="4">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="review">"I've never seen animations this smooth right out of the box. It saved our development team hundreds of hours."</p>
+                    <div class="user-info">
+                        <div class="user-avatar" style="background: #8b5cf6;">SA</div>
+                        <div>
+                            <h4>Sarah Anderson</h4>
+                            <span>Lead Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card gs-reveal" data-tilt data-tilt-max="4">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p class="review">"The best premium template I have ever used. The code quality is pristine and the design is simply gorgeous."</p>
+                    <div class="user-info">
+                        <div class="user-avatar" style="background: #4facfe;">MK</div>
+                        <div>
+                            <h4>Mike K.</h4>
+                            <span>Freelance Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section features">
+            <div class="section-header gs-reveal">
+                <h2>Simple, <span class="text-gradient">Transparent</span> Pricing</h2>
+                <p>No hidden fees. Cancel anytime.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card gs-reveal" data-tilt data-tilt-max="3">
+                    <h3>Starter</h3>
+                    <div class="price">Free</div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Basic Analytics</li>
+                        <li><i class="fa-solid fa-check"></i> 24-hour Support</li>
+                        <li><i class="fa-solid fa-check"></i> 5 Projects</li>
+                    </ul>
+                    <button class="btn btn-outline w-100 magnetic">Get Started</button>
+                </div>
+                <div class="pricing-card premium-card gs-reveal" data-tilt data-tilt-max="3">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$29<span>/mo</span></div>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Advanced Analytics</li>
+                        <li><i class="fa-solid fa-check"></i> Priority Support</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited Projects</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Domain</li>
+                    </ul>
+                    <button class="btn btn-glow w-100 magnetic">Upgrade to Pro</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section features">
+            <div class="section-header gs-reveal">
+                <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+            <div class="faq-container gs-reveal">
+                <div class="faq-item">
+                    <div class="faq-question">How fast is the setup process? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>You can get started in less than 5 minutes. Our onboarding process is designed to be seamless and intuitive.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can I cancel my subscription? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>Absolutely. You can cancel or pause your subscription at any time from your dashboard without any hidden fees.</p></div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer custom enterprise plans? <i class="fa-solid fa-chevron-down"></i></div>
+                    <div class="faq-answer"><p>Yes! Contact our sales team and we will tailor a plan specifically for your organization's needs.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cta-section" class="cta-section features">
+            <div class="cta-container gs-reveal">
+                <h2>Join the <span class="text-gradient">Waitlist</span></h2>
+                <p>Be the first to know when we launch new features and updates.</p>
+                <form id="waitlist-form" class="newsletter-form">
+                    <input type="email" id="waitlist-email" placeholder="Enter your email address" required class="form-input">
+                    <button type="submit" class="btn btn-glow magnetic" id="waitlist-btn">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">Vipin<span class="dot">.</span></div>
+            <p>Crafting digital masterpieces for the modern web.</p>
+            <div class="social-links">
+                <a href="#" class="magnetic"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="magnetic"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="magnetic"><i class="fa-brands fa-discord"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Vipin. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="video-modal" class="modal">
+        <div class="modal-content video-container">
+            <span class="close-modal" id="close-demo">&times;</span>
+            <iframe id="demo-video" src="" title="Demo Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script> <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
